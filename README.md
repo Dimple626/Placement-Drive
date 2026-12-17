@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/Dimple626/Placement-Drive/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/Dimple626/Placement-Drive/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/Dimple626/Placement-Drive/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Dimple626/Placement-Drive/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Dimple626/Placement-Drive/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Dimple626/Placement-Drive/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Dimple626/Placement-Drive/tree/master/3903-smallest-stable-index-i) |
@@ -744,6 +745,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/Dimple626/Placement-Drive/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Dimple626/Placement-Drive/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3546-equal-sum-grid-partition-i](https://github.com/Dimple626/Placement-Drive/tree/master/3546-equal-sum-grid-partition-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Dimple626/Placement-Drive/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Monotonic Stack
 |  |
 | ------- |
