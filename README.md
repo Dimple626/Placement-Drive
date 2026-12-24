@@ -515,6 +515,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Dimple626/Placement-Drive/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Dimple626/Placement-Drive/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Dimple626/Placement-Drive/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Dimple626/Placement-Drive/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/Dimple626/Placement-Drive/tree/master/0396-rotate-function) |
 | [0441-arranging-coins](https://github.com/Dimple626/Placement-Drive/tree/master/0441-arranging-coins) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dimple626/Placement-Drive/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -918,4 +919,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Dimple626/Placement-Drive/tree/master/0141-linked-list-cycle) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Dimple626/Placement-Drive/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
