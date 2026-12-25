@@ -362,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Dimple626/Placement-Drive/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Dimple626/Placement-Drive/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/Dimple626/Placement-Drive/tree/master/0572-subtree-of-another-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Dimple626/Placement-Drive/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Dimple626/Placement-Drive/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Dimple626/Placement-Drive/tree/master/0743-network-delay-time) |
 | [0872-leaf-similar-trees](https://github.com/Dimple626/Placement-Drive/tree/master/0872-leaf-similar-trees) |
@@ -379,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Dimple626/Placement-Drive/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/Dimple626/Placement-Drive/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/Dimple626/Placement-Drive/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Dimple626/Placement-Drive/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Dimple626/Placement-Drive/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Dimple626/Placement-Drive/tree/master/0743-network-delay-time) |
 | [0994-rotting-oranges](https://github.com/Dimple626/Placement-Drive/tree/master/0994-rotting-oranges) |
@@ -421,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Dimple626/Placement-Drive/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Dimple626/Placement-Drive/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/Dimple626/Placement-Drive/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/Dimple626/Placement-Drive/tree/master/0672-bulb-switcher-ii) |
 | [1009-complement-of-base-10-integer](https://github.com/Dimple626/Placement-Drive/tree/master/1009-complement-of-base-10-integer) |
 ## Two Pointers
 |  |
@@ -521,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dimple626/Placement-Drive/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/Dimple626/Placement-Drive/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Dimple626/Placement-Drive/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Dimple626/Placement-Drive/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/Dimple626/Placement-Drive/tree/master/0788-rotated-digits) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Dimple626/Placement-Drive/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/Dimple626/Placement-Drive/tree/master/1137-n-th-tribonacci-number) |
